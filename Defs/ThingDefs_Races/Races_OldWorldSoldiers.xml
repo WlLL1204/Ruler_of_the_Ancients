@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 旧世界の兵隊: 失われた文明の軍制が虫へと変質したアノマリー群。
+	     階級ごとに複数種が存在するが、特殊能力は持たない。
+	     テクスチャは暫定でバニラのメガスパイダーを使用。 -->
+
+	<ThingDef Name="Rota_BaseOldWorldSoldier" ParentName="BaseFleshbeast" Abstract="True">
+	</ThingDef>
+
+	<ThingDef ParentName="Rota_BaseOldWorldSoldier">
+		<defName>Rota_OldWorldScout</defName>
+		<label>旧世界の斥候</label>
+		<description>旧世界の軍隊の最前線を担う、小型の変質虫。硬い外骨格を持ち、素早く這い回って隊列の目と耳として機能していたと見える。\n\n単体では脅威は小さいが、斥候が複数集まると辺り一帯を素早く蹂躙する。</description>
+		<statBases>
+			<MoveSpeed>5.1</MoveSpeed>
+			<MinimumContainmentStrength>20</MinimumContainmentStrength>
+			<ToxicResistance>0.3</ToxicResistance>
+		</statBases>
+		<race>
+			<body>BeetleLikeWithClaw</body>
+			<baseBodySize>0.6</baseBodySize>
+			<baseHealthScale>0.45</baseHealthScale>
+			<lifeExpectancy>10</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>EntityFullyFormed</def>
+					<soundWounded>Pawn_Megascarab_Wounded</soundWounded>
+					<soundDeath>Pawn_Megascarab_Death</soundDeath>
+					<soundCall>Pawn_Megascarab_Call</soundCall>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+		</race>
+		<comps>
+			<li Class="CompProperties_AttachPoints">
+				<points>
+					<li>
+						<offset>(-.21, 0, .21)</offset>
+						<type>PlatformRestraint0</type>
+					</li>
+					<li>
+						<offset>(.21, 0, .21)</offset>
+						<type>PlatformRestraint1</type>
+					</li>
+					<li>
+						<offset>(.21, 0, -.21)</offset>
+						<type>PlatformRestraint2</type>
+					</li>
+					<li>
+						<offset>(-.21, 0, -.21)</offset>
+						<type>PlatformRestraint3</type>
+					</li>
+				</points>
+			</li>
+			<li Class="CompProperties_Studiable">
+				<frequencyTicks>120000</frequencyTicks>
+				<knowledgeCategory>Basic</knowledgeCategory>
+				<minMonolithLevelForStudy>1</minMonolithLevelForStudy>
+				<anomalyKnowledge>1</anomalyKnowledge>
+				<requiresHoldingPlatform>true</requiresHoldingPlatform>
+			</li>
+			<li Class="CompProperties_ProducesBioferrite">
+				<bioferriteDensity>2</bioferriteDensity>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>頭部の爪</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>6</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>
+				<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+				<soundMeleeHit>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHit>
+			</li>
+			<li>
+				<label>頭</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>3</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.1</chanceFactor>
+				<soundMeleeHit>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHit>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="Rota_BaseOldWorldSoldier">
+		<defName>Rota_OldWorldInfantry</defName>
+		<label>旧世界の歩兵</label>
+		<description>旧世界の軍隊の中核を成す、人間ほどの大きさの変質虫。頭部の爪で近接戦を行い、かつての歩兵隊列の一員であった痕跡がうかがえる。\n\n斥候より頑丈で、単体でも十分な脅威となる。</description>
+		<statBases>
+			<MoveSpeed>4.3</MoveSpeed>
+			<MinimumContainmentStrength>40</MinimumContainmentStrength>
+			<ToxicResistance>0.3</ToxicResistance>
+		</statBases>
+		<race>
+			<body>BeetleLikeWithClaw</body>
+			<baseBodySize>1</baseBodySize>
+			<baseHealthScale>1</baseHealthScale>
+			<lifeExpectancy>15</lifeExpectancy>
+			<canBecomeShambler>true</canBecomeShambler>
+			<lifeStageAges>
+				<li>
+					<def>EntityFullyFormed</def>
+					<soundWounded>Pawn_Spelopede_Pain</soundWounded>
+					<soundDeath>Pawn_Spelopede_Death</soundDeath>
+					<soundCall>Pawn_Spelopede_Call</soundCall>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+		</race>
+		<comps>
+			<li Class="CompProperties_AttachPoints">
+				<points>
+					<li>
+						<offset>(-.35, 0, .5)</offset>
+						<type>PlatformRestraint0</type>
+					</li>
+					<li>
+						<offset>(.35, 0, .5)</offset>
+						<type>PlatformRestraint1</type>
+					</li>
+					<li>
+						<offset>(.3, 0, -.45)</offset>
+						<type>PlatformRestraint2</type>
+					</li>
+					<li>
+						<offset>(-.3, 0, -.45)</offset>
+						<type>PlatformRestraint3</type>
+					</li>
+				</points>
+			</li>
+			<li Class="CompProperties_Studiable">
+				<frequencyTicks>120000</frequencyTicks>
+				<knowledgeCategory>Basic</knowledgeCategory>
+				<minMonolithLevelForStudy>1</minMonolithLevelForStudy>
+				<anomalyKnowledge>2</anomalyKnowledge>
+				<requiresHoldingPlatform>true</requiresHoldingPlatform>
+			</li>
+			<li Class="CompProperties_ProducesBioferrite">
+				<bioferriteDensity>2</bioferriteDensity>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>頭部の爪</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>
+				<soundMeleeHit>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHit>
+			</li>
+			<li>
+				<label>頭</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>3</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+				<soundMeleeHit>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHit>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="Rota_BaseOldWorldSoldier">
+		<defName>Rota_OldWorldHeavy</defName>
+		<label>旧世界の重装兵</label>
+		<description>厚い外骨格を纏った旧世界の重装歩兵。動きは鈍いが、頭部の爪と硬い甲殻で前線を押し固めていたと見える。\n\n歩兵より遥かに頑丈で、近接でも容赦ない。</description>
+		<statBases>
+			<MoveSpeed>3.6</MoveSpeed>
+			<MinimumContainmentStrength>50</MinimumContainmentStrength>
+			<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+			<ToxicResistance>0.4</ToxicResistance>
+		</statBases>
+		<race>
+			<body>BeetleLikeWithClaw</body>
+			<baseBodySize>1.2</baseBodySize>
+			<baseHealthScale>1.3</baseHealthScale>
+			<lifeExpectancy>15</lifeExpectancy>
+			<canBecomeShambler>true</canBecomeShambler>
+			<lifeStageAges>
+				<li>
+					<def>EntityFullyFormed</def>
+					<soundWounded>Pawn_BigInsect_Pain</soundWounded>
+					<soundDeath>Pawn_BigInsect_Death</soundDeath>
+					<soundCall>Pawn_BigInsect_Call</soundCall>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+		</race>
+		<comps>
+			<li Class="CompProperties_AttachPoints">
+				<points>
+					<li>
+						<offset>(-.35, 0, .5)</offset>
+						<type>PlatformRestraint0</type>
+					</li>
+					<li>
+						<offset>(.35, 0, .5)</offset>
+						<type>PlatformRestraint1</type>
+					</li>
+					<li>
+						<offset>(.3, 0, -.45)</offset>
+						<type>PlatformRestraint2</type>
+					</li>
+					<li>
+						<offset>(-.3, 0, -.45)</offset>
+						<type>PlatformRestraint3</type>
+					</li>
+				</points>
+			</li>
+			<li Class="CompProperties_Studiable">
+				<frequencyTicks>120000</frequencyTicks>
+				<knowledgeCategory>Basic</knowledgeCategory>
+				<minMonolithLevelForStudy>1</minMonolithLevelForStudy>
+				<anomalyKnowledge>2</anomalyKnowledge>
+				<requiresHoldingPlatform>true</requiresHoldingPlatform>
+			</li>
+			<li Class="CompProperties_ProducesBioferrite">
+				<bioferriteDensity>2</bioferriteDensity>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>頭部の爪</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2.2</cooldownTime>
+				<linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>
+				<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+				<soundMeleeHit>Pawn_Melee_BigBash_HitPawn</soundMeleeHit>
+			</li>
+			<li>
+				<label>頭</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>4</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+				<soundMeleeHit>Pawn_Melee_BigBash_HitPawn</soundMeleeHit>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="Rota_BaseOldWorldSoldier">
+		<defName>Rota_OldWorldSquad</defName>
+		<label>旧世界の小隊</label>
+		<description>旧世界の軍隊における大型の戦力単位。巨大な変質虫の姿で、硬い外骨格と頭部の爪を振り回して前線を切り開く。かつての小隊規模の戦闘を一人で担っていた痕跡がうかがえる。\n\n倒すのは容易ではないが、一体として戦い、一体として消える。</description>
+		<statBases>
+			<MoveSpeed>3.5</MoveSpeed>
+			<MinimumContainmentStrength>75</MinimumContainmentStrength>
+			<ToxicResistance>0.5</ToxicResistance>
+		</statBases>
+		<race>
+			<body>BeetleLikeWithClaw</body>
+			<baseBodySize>3</baseBodySize>
+			<baseHealthScale>1.2</baseHealthScale>
+			<lifeExpectancy>15</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>EntityFullyFormed</def>
+					<soundWounded>Pawn_BigInsect_Pain</soundWounded>
+					<soundDeath>Pawn_BigInsect_Death</soundDeath>
+					<soundCall>Pawn_BigInsect_Call</soundCall>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+		</race>
+		<comps>
+			<li Class="CompProperties_AttachPoints">
+				<points>
+					<li>
+						<offset>(-.71, 0, .71)</offset>
+						<type>PlatformRestraint0</type>
+					</li>
+					<li>
+						<offset>(.71, 0, .71)</offset>
+						<type>PlatformRestraint1</type>
+					</li>
+					<li>
+						<offset>(.71, 0, -.71)</offset>
+						<type>PlatformRestraint2</type>
+					</li>
+					<li>
+						<offset>(-.71, 0, -.71)</offset>
+						<type>PlatformRestraint3</type>
+					</li>
+				</points>
+			</li>
+			<li Class="CompProperties_Studiable">
+				<frequencyTicks>120000</frequencyTicks>
+				<knowledgeCategory>Advanced</knowledgeCategory>
+				<minMonolithLevelForStudy>1</minMonolithLevelForStudy>
+				<anomalyKnowledge>2.5</anomalyKnowledge>
+				<requiresHoldingPlatform>true</requiresHoldingPlatform>
+			</li>
+			<li Class="CompProperties_ProducesBioferrite">
+				<bioferriteDensity>2</bioferriteDensity>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>頭部の爪</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2.2</cooldownTime>
+				<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+				<linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>
+				<soundMeleeHit>Pawn_Melee_BigBash_HitPawn</soundMeleeHit>
+			</li>
+			<li>
+				<label>頭</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>5</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+				<chanceFactor>0.2</chanceFactor>
+				<soundMeleeHit>Pawn_Melee_BigBash_HitPawn</soundMeleeHit>
+			</li>
+		</tools>
+	</ThingDef>
+
+</Defs>

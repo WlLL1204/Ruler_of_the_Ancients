@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Ruler of the Ancients</name>
+	<author>Will1204</author>
+	<packageId>Will.RulerOfTheAncients</packageId>
+	<modVersion>0.1.0</modVersion>
+	<description>
+旧世界の支配者 — 失われた文明の遺産と、その頂点に立つ者たちの物語。
+
+Ruler of the Ancients — a tale of lost civilization and those who rule at its apex.
+
+（開発中 / Work in progress）
+	</description>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Anomaly</packageId>
+			<displayName>Anomaly</displayName>
+		</li>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>brrainz.harmony</li>
+		<li>Will.VoidAwake</li>
+	</loadAfter>
+</ModMetaData>

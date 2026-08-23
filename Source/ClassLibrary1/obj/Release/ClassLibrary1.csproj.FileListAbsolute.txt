@@ -1,0 +1,4 @@
+c:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NoctiRace\Source\ClassLibrary1\obj\Release\ClassLibrary1.csproj.AssemblyReference.cache
+c:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NoctiRace\Source\ClassLibrary1\obj\Release\ClassLibrary1.csproj.CoreCompileInputs.cache
+c:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NoctiRace\Assemblies\ClassLibrary1.dll
+c:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NoctiRace\Source\ClassLibrary1\obj\Release\ClassLibrary1.dll

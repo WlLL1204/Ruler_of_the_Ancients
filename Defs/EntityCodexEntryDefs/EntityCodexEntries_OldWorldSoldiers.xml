@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<EntityCodexEntryDef>
+		<defName>Rota_OldWorldSoldiers</defName>
+		<label>旧世界の兵隊</label>
+		<description>失われた文明の軍制が虫へと変質したアノマリー群。斥候・歩兵・重装兵・小隊の四種が存在し、かつての軍隊の階級構造をうかがわせる。\n\nいずれも単体として戦い、一体として消える。</description>
+		<category>Basic</category>
+		<uiIconPath>UI/CodexEntries/Fleshbeasts</uiIconPath>
+		<linkedThings>
+			<li>Rota_OldWorldScout</li>
+			<li>Rota_OldWorldInfantry</li>
+			<li>Rota_OldWorldHeavy</li>
+			<li>Rota_OldWorldSquad</li>
+		</linkedThings>
+		<orderInCategory>210</orderInCategory>
+	</EntityCodexEntryDef>
+
+</Defs>

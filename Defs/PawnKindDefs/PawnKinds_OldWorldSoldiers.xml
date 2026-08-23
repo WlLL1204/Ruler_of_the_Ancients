@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 暫定テクスチャ: 全種バニラのメガスパイダー。drawSize で階級差を表現。 -->
+
+	<PawnKindDef ParentName="BaseFleshbeastKind">
+		<defName>Rota_OldWorldScout</defName>
+		<label>旧世界の斥候</label>
+		<race>Rota_OldWorldScout</race>
+		<combatPower>25</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Megaspider</texPath>
+					<drawSize>1.2</drawSize>
+					<color>(170,155,130)</color>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Dessicated_Megaspider</texPath>
+					<drawSize>1.2</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="BaseFleshbeastKind">
+		<defName>Rota_OldWorldInfantry</defName>
+		<label>旧世界の歩兵</label>
+		<race>Rota_OldWorldInfantry</race>
+		<combatPower>70</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Megaspider</texPath>
+					<drawSize>1.8</drawSize>
+					<color>(156,148,125)</color>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Dessicated_Megaspider</texPath>
+					<drawSize>1.8</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="BaseFleshbeastKind">
+		<defName>Rota_OldWorldHeavy</defName>
+		<label>旧世界の重装兵</label>
+		<race>Rota_OldWorldHeavy</race>
+		<combatPower>90</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Megaspider</texPath>
+					<drawSize>2.2</drawSize>
+					<color>(154,125,94)</color>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Dessicated_Megaspider</texPath>
+					<drawSize>2.2</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="BaseFleshbeastKind">
+		<defName>Rota_OldWorldSquad</defName>
+		<label>旧世界の小隊</label>
+		<race>Rota_OldWorldSquad</race>
+		<combatPower>280</combatPower>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Megaspider</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>3</drawSize>
+					<color>(150,120,90)</color>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/Megaspider/Dessicated_Megaspider</texPath>
+					<drawSize>3</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+
+</Defs>
